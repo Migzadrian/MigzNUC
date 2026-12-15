@@ -10,7 +10,7 @@
 
 <br>
 
-> *"First-year BSIT student at **National University Clark**. Focused on mastering the basics, turning lessons into working code, and improving with every lab task. Away from the keyboard, I enjoy hanging out with friends, gaming, and keeping things chill."*
+> *"First-year BSIT and studies at National University Clark. Still a newbie, turning lessons into working code, and improving with every lab task. Away from the keyboard, I enjoy hanging out with friends, gaming, and keeping things chill."*
 
 </div>
 
