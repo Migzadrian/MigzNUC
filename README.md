@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile.jpeg" width="130" style="border-radius: 50%;" alt="Migz Adrian Cajuguiran">
+<img src="Miguelito.jpeg" width="130" style="border-radius: 50%;" alt="Migz Adrian Cajuguiran">
 
 # `hi, i'm migz` <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="24" alt="wave">
 
