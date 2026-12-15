@@ -29,15 +29,15 @@
 | Level | Institution |
 | :--- | :--- |
 | **College (`BSIT`)** | National University Clark |
-| **Senior High School** | *[Your Senior High School]* |
-| **Junior High School** | *[Your Junior High School]* |
-| **Elementary** | *[Your Elementary School]* |
+| **Senior High School** | Children of Fatima Mabalacat |
+| **Junior High School** | Dona asuncion Lee integrated school |
+| **Elementary** | Santos Ventura |
 
 ---
 
 ### `04 // favorites`
 
-`🤗 friends` &nbsp; `🎮 gaming` &nbsp; `🤓 romcom anime` &nbsp; `🧋 milk tea & snacks` &nbsp; `😂 good vibes`
+`🤗 Loved ones` &nbsp; `🎮 gaming` &nbsp; `🤓 Working out` &nbsp; `🧋 Basketball`
 
 ---
 
